@@ -22,7 +22,7 @@ routing = ["zai"]
 
 [models.zai_glm.providers.zai]
 type = "anthropic"
-model_name = "claude-3-5-sonnet-20241022"
+model_name = "assistant-model-3-5-sonnet-20241022"
 api_base = "https://api.z.ai/api/anthropic/v1/messages"
 
 [functions.routage_chat]

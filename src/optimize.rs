@@ -384,7 +384,7 @@ async fn run_optimization(state: AppState, run_id: String, req: PromptOptimizeRe
 
 fn adapt_prompt_for_model(system_prompt: &str, model: &str) -> String {
     let lower = model.to_lowercase();
-    if lower.contains("claude") {
+    if lower.contains("assistant-model") {
         format!(
             "{}",
             system_prompt
@@ -406,8 +406,8 @@ fn adapt_prompt_for_model(system_prompt: &str, model: &str) -> String {
 
 fn adapt_template_for_model(template: &str, model: &str) -> String {
     let lower = model.to_lowercase();
-    if lower.contains("claude") {
-        // Claude benefits from XML-style tags for placeholders
+    if lower.contains("assistant-model") {
+        // assistant-model benefits from XML-style tags for placeholders
         template.replace("{", "<").replace("}", ">")
     } else if lower.contains("gemini") || lower.contains("google") {
         // Gemini often benefits from more explicit formatting
