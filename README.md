@@ -1,12 +1,5 @@
 # Routage
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/Routage/releases/download/intro-video/awdemos-Routage-intro.mp4?v=3"><img src="https://github.com/awdemos/Routage/releases/download/intro-video/awdemos-Routage-preview.gif?v=3" alt="Routage intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/Routage/releases/download/intro-video/awdemos-Routage-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/Routage/releases/download/intro-video/awdemos-Routage-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 Routage is a small async Rust web service that takes a prompt plus a list of candidate models, picks one of them, forwards the inference through a TensorZero gateway, and records the outcome so later choices adapt. It ships with a Docker Compose setup, a SQLite or Postgres store, Prometheus metrics, and a TypeScript plugin for OpenCode.
 
 ## What it does
