@@ -1,5 +1,7 @@
 # Routage
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 Routage is a small async Rust web service that takes a prompt plus a list of candidate models, picks one of them, forwards the inference through a TensorZero gateway, and records the outcome so later choices adapt. It ships with a Docker Compose setup, a SQLite or Postgres store, Prometheus metrics, and a TypeScript plugin for OpenCode.
 
 ## What it does
